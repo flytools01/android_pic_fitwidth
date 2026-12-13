@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fit Width</string>
+    <string name="tagline">A 1024 px-wide copy. The original stays in your gallery.</string>
+    <string name="choose_photo">Choose photo</string>
+    <string name="choose_another">Choose another photo</string>
+    <string name="resize">Resize to 1024 px</string>
+    <string name="empty_title">No photo selected</string>
+    <string name="empty_body">Choose a photo from your gallery to see its file size and pixel dimensions.</string>
+    <string name="file_size">File size</string>
+    <string name="dimensions">Dimensions</string>
+    <string name="original">Original</string>
+    <string name="saved_copy">Saved copy</string>
+    <string name="reading">Reading photo…</string>
+    <string name="resizing">Resizing and saving…</string>
+    <string name="pixels">%1$d × %2$d px</string>
+    <string name="already_small">This photo is %1$d × %2$d px. It is already within 1024 px wide, so nothing was enlarged or saved.</string>
+    <string name="saved_to">Saved to %1$s. The original file was not changed.</string>
+    <string name="read_denied">Photo access was denied. Allow it in settings, or pick the photo again with the system picker.</string>
+    <string name="write_denied">Saving to the gallery needs storage permission on Android 9 and earlier.</string>
+    <string name="open_settings">Open app settings</string>
+    <string name="preview_unavailable">Details loaded, but a preview could not be decoded. Resize will still use the original file.</string>
+    <string name="too_large">This photo is too large to resize on this device.</string>
+    <string name="decode_failed">Could not decode that image.</string>
+    <string name="open_failed">Could not open that photo.</string>
+    <string name="save_failed">Could not save the resized copy.</string>
+    <string name="generic_error">Something went wrong while working on that photo.</string>
+    <string name="unnamed_photo">Photo</string>
+    <string name="size_unavailable">Size unavailable</string>
+    <string name="size_bytes">%1$d B</string>
+    <string name="size_kilobytes">%1$.1f KB</string>
+    <string name="size_megabytes">%1$.1f MB</string>
+    <string name="size_gigabytes">%1$.2f GB</string>
+    <string name="language_system">Auto</string>
+    <string name="language_english">EN</string>
+    <string name="language_chinese">中文</string>
+    <string name="language_switch_system">Follow system language</string>
+    <string name="language_switch_english">English</string>
+    <string name="language_switch_chinese">Simplified Chinese</string>
+</resources>
